@@ -1,0 +1,93 @@
+# Personal Use & Share-Alike License (PUSAL-1.0)
+
+Copyright (c) 2027 Collin Beurskens
+
+All rights reserved.
+
+## 1. Grant of Permission
+
+Permission is hereby granted, free of charge, to any individual obtaining a copy of this software and its associated documentation (the "Software"), to use, study, copy, modify and distribute the Software, subject to the conditions of this license.
+
+This permission is limited to non-commercial purposes.
+
+## 2. Permitted Use
+
+You are permitted to:
+
+- Use the Software for personal purposes.
+- Study and modify the source code.
+- Create derivative works and forks.
+- Distribute original or modified copies.
+- Incorporate portions of the Software into other projects, provided all applicable terms of this license are followed.
+
+## 3. Commercial Restrictions
+
+Commercial use of the Software is strictly prohibited without prior written permission from the original copyright holder.
+
+Commercial use includes, but is not limited to:
+
+- Selling the Software or derivative works.
+- Using the Software to generate revenue.
+- Offering the Software as part of a paid service.
+- Using the Software for commercial business operations.
+- Monetizing the Software through advertisements or subscriptions.
+
+Individuals and organizations must obtain separate written authorization before engaging in commercial use.
+
+## 4. Share-Alike Requirement
+
+Any modified version, derivative work, or project incorporating substantial portions of the Software must:
+
+- Be distributed under this exact license, PUSAL-1.0.
+- Preserve all applicable copyright notices.
+- Include a complete copy of this license.
+- Remain subject to the same non-commercial restrictions.
+
+You may not relicense covered derivative works under terms that remove or weaken these restrictions.
+
+## 5. Attribution
+
+When distributing the Software or derivative works, you must:
+
+- Retain the original copyright notice.
+- Include a copy of this license.
+- Clearly identify the original Software and its original author.
+- Clearly indicate any modifications made.
+
+Attribution must not imply endorsement by the original author.
+
+## 6. No Additional Restrictions
+
+You may not impose additional restrictions that prevent recipients from exercising the rights granted by this license.
+
+## 7. Termination
+
+Any violation of the terms of this license automatically terminates the permissions granted to the violating party.
+
+Permissions may be reinstated if the violation is corrected, subject to applicable law and any conditions imposed by the copyright holder.
+
+## 8. Third-Party Components
+
+This license does not override the licenses of third-party software, libraries, assets or other materials included in or used by the Software.
+
+Third-party components remain subject to their respective licenses.
+
+## 9. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+## 10. Commercial Licensing
+
+The original copyright holder retains the right to grant separate commercial licenses under different terms.
+
+Requests for commercial licensing must be directed to the original copyright holder.
+
+---
+
+**License:** PUSAL-1.0  
+**Type:** Source-available, non-commercial, reciprocal license  
+**Commercial use:** Prohibited without written permission  
+**Modification:** Permitted  
+**Redistribution:** Permitted under the same license
