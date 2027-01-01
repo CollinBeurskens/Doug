@@ -5,11 +5,7 @@
 <h3 align="center">Your little banner buddy.</h3>
 
 <p align="center">
-  Doug makes creating beautiful GitHub banners simple.
-  Give your projects a personality with custom banners
-  that make every repository stand out.
+  Doug makes creating simple, clean GitHub banners effortless.
+  Give your repositories a neat and consistent look with just a few clicks.
 </p>
 
-<p align="center">
-  <strong>Custom banners</strong> · <strong>Beautiful designs</strong> · <strong>GitHub-ready</strong>
-</p>
